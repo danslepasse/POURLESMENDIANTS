@@ -15,15 +15,19 @@
 </style></head><body>
 <header class="top"><a class="brand" href="https://t.me/pourlesmendiants">POURLESMENDIANTS</a><button class="pill" id="cartBtn">Cart <span id="cnt">0</span></button></header>
 <main>
-<section class="hero"><div class="micro">01 — 04 / COLLECTION</div><div class="micro">[ WORLDWIDE ]</div><h1>DEPRIVATION<br>OF LIBERTY<span class="sub">POURLESMENDIANTS — 2026</span></h1><div class="bottomline"><span>Clothing / Objects</span><span>Black · White</span></div></section>
+<section class="hero"><div class="micro">01 — 09 / COLLECTION</div><div class="micro">[ WORLDWIDE ]</div><h1>DEPRIVATION<br>OF LIBERTY<span class="sub">POURLESMENDIANTS — 2026</span></h1><div class="bottomline"><span>Clothing / Objects</span><span>Black · White</span></div></section>
 <section class="grid" id="grid"></section>
 <footer>Manager <a href="https://t.me/icausepainonly">@icausepainonly</a>, channel <a href="https://t.me/pourlesmendiants">@pourlesmendiants</a></footer>
 </main>
 <div class="sheet" id="look" hidden></div>
 <div class="sheet" id="cart" hidden></div>
 <script>
-const LOOKS=[{"id": 1, "name": "Childhood. Father", "pieces": [{"name": "LEATHER BLAZER", "price": 40000}, {"name": "SOFT AND SEXY SKIRT", "price": 8000}], "img": {"black": "look1-black.jpg", "white": "look1-white.jpg"}}, {"id": 2, "name": "Childhood. Mother", "pieces": [{"name": "WOOL BLAZER", "price": 20000}, {"name": "BREECHES", "price": 8000}], "img": {"black": "look2-black.jpg", "white": "look2-white.jpg"}}, {"id": 3, "name": "SchizophrenicKid", "pieces": [{"name": "LEATHER JACKET", "price": 40000}, {"name": "FUCK YOU JEANS", "price": 8000}], "img": {"black": "look3-black.jpg", "white": "look3-white.jpg"}}, {"id": 4, "name": "MentalHospital", "pieces": [{"name": "KILL ME JACKET", "price": 20000}, {"name": "MAYBE... JEANS", "price": 8000}], "img": {"black": "look4-black.jpg", "white": "look4-white.jpg"}}];
-const MGR='icausepainonly',MAX=40,CN={black:'Black',white:'White'};
+const LOOKS=[{"id": 1, "name": "Childhood. Father", "pieces": [{"name": "LEATHER BLAZER", "price": 40000}, {"name": "SOFT AND SEXY SKIRT", "price": 8000}], "img": {"black": "look1-black.jpg", "white": "look1-white.jpg"}}, {"id": 2, "name": "Childhood. Mother", "pieces": [{"name": "WOOL BLAZER", "price": 20000}, {"name": "BREECHES", "price": 8000}], "img": {"black": "look2-black.jpg", "white": "look2-white.jpg"}}, {"id": 3, "name": "SchizophrenicKid", "pieces": [{"name": "LEATHER JACKET", "price": 40000}, {"name": "FUCK YOU JEANS", "price": 8000}], "img": {"black": "look3-black.jpg", "white": "look3-white.jpg"}}, {"id": 4, "name": "MentalHospital", "pieces": [{"name": "KILL ME JACKET", "price": 20000}, {"name": "MAYBE... JEANS", "price": 8000}], "img": {"black": "look4-black.jpg", "white": "look4-white.jpg"}}, {"id":5,"name":"TO THE MOON","pieces":[{"name":"TO THE MOON","price":15000}],"img":{"black":"to-the-moon.jpg","white":"to-the-moon.jpg"}},
+{"id":6,"name":"SQUID","pieces":[{"name":"SQUID","price":15000}],"img":{"black":"squid.jpg","white":"squid.jpg"}},
+{"id":7,"name":"OBSESSED","pieces":[{"name":"OBSESSED","price":10000}],"img":{"black":"obsessed.jpg","white":"obsessed.jpg"}},
+{"id":8,"name":"théorie de la relativité d'Einstein","pieces":[{"name":"théorie de la relativité d'Einstein","price":80000}],"img":{"black":"einstein-relativity.jpg","white":"einstein-relativity.jpg"}},
+{"id":9,"name":"DEATH OF A HEART","pieces":[{"name":"DEATH OF A HEART","price":20000}],"img":{"black":"death-of-a-heart.jpg","white":"death-of-a-heart.jpg"}}];
+const MGR='icausepainonly',MAX=40,CN={black:'Black',white:'White'}];
 const tg=window.Telegram&&window.Telegram.WebApp;
 if(tg){try{tg.ready();tg.expand();if(tg.colorScheme)document.documentElement.dataset.theme=tg.colorScheme}catch(e){}}
 const $=s=>document.querySelector(s);
