@@ -23,8 +23,9 @@
 <div class="sheet" id="cart" hidden></div>
 <script>
 const LOOKS=[{"id": 1, "name": "Childhood. Father", "pieces": [{"name": "LEATHER BLAZER", "price": 40000}, {"name": "SOFT AND SEXY SKIRT", "price": 8000}], "img": {"black": "look1-black.jpg", "white": "look1-white.jpg"}}, {"id": 2, "name": "Childhood. Mother", "pieces": [{"name": "WOOL BLAZER", "price": 20000}, {"name": "BREECHES", "price": 8000}], "img": {"black": "look2-black.jpg", "white": "look2-white.jpg"}}, {"id": 3, "name": "SchizophrenicKid", "pieces": [{"name": "LEATHER JACKET", "price": 40000}, {"name": "FUCK YOU JEANS", "price": 8000}], "img": {"black": "look3-black.jpg", "white": "look3-white.jpg"}}, {"id": 4, "name": "MentalHospital", "pieces": [{"name": "KILL ME JACKET", "price": 20000}, {"name": "MAYBE... JEANS", "price": 8000}], "img": {"black": "look4-black.jpg", "white": "look4-white.jpg"}}, {"id":5,"name":"TO THE MOON","pieces":[{"name":"TO THE MOON","price":15000}],"img":{"black":"to-the-moon.jpg","white":"to-the-moon.jpg"}}, {"id":6,"name":"SQUID","pieces":[{"name":"SQUID","price":15000}],"img":{"black":"squid.jpg","white":"squid.jpg"}}, {"id":7,"name":"OBSESSED","pieces":[{"name":"OBSESSED","price":10000}],"img":{"black":"obsessed.jpg","white":"obsessed.jpg"}}, {"id":8,"name":"théorie de la relativité d'Einstein","pieces":[{"name":"théorie de la relativité d'Einstein","price":80000}],"img":{"black":"einstein-relativity.jpg","white":"einstein-relativity.jpg"}}, {"id":9,"name":"DEATH OF A HEART","pieces":[{"name":"DEATH OF A HEART","price":20000}],"img":{"black":"death-of-a-heart.jpg","white":"death-of-a-heart.jpg"}}
-const MGR='icausepainonly',MAX=40,CN={black:'Black',white:'White'}];
-const tg=window.Telegram&&window.Telegram.WebApp;
+];
+
+const MGR='icausepainonly',MAX=40,CN={black:'Black',white:'White'};
 if(tg){try{tg.ready();tg.expand();if(tg.colorScheme)document.documentElement.dataset.theme=tg.colorScheme}catch(e){}}
 const $=s=>document.querySelector(s);
 const fmt=n=>n.toLocaleString('ru-RU')+' ₽';
